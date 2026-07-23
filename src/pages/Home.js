@@ -1,0 +1,1 @@
+import {Link} from 'react-router-dom';export default ()=> <div><h2>Home</h2><p>Welcome</p><Link to='/books'>Books</Link><br/><Link to='/authors'>Authors</Link><br/><Link to='/about'>About</Link></div>;

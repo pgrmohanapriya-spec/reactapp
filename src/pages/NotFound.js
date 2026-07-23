@@ -1,0 +1,1 @@
+import {Link} from 'react-router-dom';export default ()=> <div><h2>NotFound</h2><p>404</p><Link to='/'>Return Home</Link></div>;
